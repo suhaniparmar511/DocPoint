@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Uploads and temporary processing files
+uploads/*
+!uploads/.gitkeep
+backend/uploads/*
+!backend/uploads/.gitkeep
+tmp/
+temp/
+*.tmp
+*.temp
+*.log
+
+# Build and distribution artifacts
+build/
+dist/
+.vite/
+
+# Test and coverage artifacts
+coverage/
+htmlcov/
+.coverage
+test-results/
+playwright-report/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

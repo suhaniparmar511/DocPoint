@@ -1,0 +1,126 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-teal: #194350;
+  --color-coral: #ff8882;
+  --color-peach: #ffc2b4;
+  --color-sage: #9dbeb8;
+
+  --bg-primary: #faf9f6;
+  --bg-elevated: #ffffff;
+  --bg-muted: #eef5f3;
+  --bg-peach-soft: #fff2ef;
+
+  --border-color: #9dbeb8;
+  --border-subtle: rgba(157, 190, 184, 0.45);
+
+  --text-primary: #194350;
+  --text-secondary: #37616e;
+  --text-muted: #5b808b;
+
+  --grid-line-hero: rgba(25, 67, 80, 0.045);
+  --grid-line-subtle: rgba(25, 67, 80, 0.028);
+  --grid-size: 56px;
+}
+
+.dark {
+  --bg-primary: #0d232a;
+  --bg-elevated: #194350;
+  --bg-muted: #12313b;
+  --bg-peach-soft: #235868;
+
+  --border-color: #2c6273;
+  --border-subtle: rgba(157, 190, 184, 0.25);
+
+  --text-primary: #faf9f6;
+  --text-secondary: #d5e5e2;
+  --text-muted: #9dbeb8;
+
+  --grid-line-hero: rgba(157, 190, 184, 0.06);
+  --grid-line-subtle: rgba(157, 190, 184, 0.035);
+}
+
+@layer base {
+  html {
+    font-family: Inter, system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: 'DM Serif Display', Georgia, serif;
+    letter-spacing: -0.01em;
+    overflow-wrap: anywhere;
+  }
+
+  section[id] {
+    scroll-margin-top: 4.5rem;
+  }
+}
+
+.wrap-anywhere {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.dark ::selection {
+  background-color: rgba(255, 136, 130, 0.38);
+  color: #faf9f6;
+}
+
+.font-brand {
+  font-family: 'Jersey 10', sans-serif;
+}
+
+.font-accent {
+  font-family: 'Lobster Two', cursive;
+}
+
+/* Sophisticated continuous background grid system */
+.bg-docpoint-grid {
+  background-color: var(--bg-primary);
+  background-image:
+    linear-gradient(to right, var(--grid-line-subtle) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line-subtle) 1px, transparent 1px);
+  background-size: var(--grid-size) var(--grid-size);
+  background-position: center top;
+}
+
+.bg-docpoint-grid-hero {
+  background-image:
+    linear-gradient(to right, var(--grid-line-hero) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line-hero) 1px, transparent 1px);
+  background-size: var(--grid-size) var(--grid-size);
+  background-position: center top;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(157, 190, 184, 0.5);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(25, 67, 80, 0.65);
+}

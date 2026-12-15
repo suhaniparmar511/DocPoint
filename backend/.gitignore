@@ -1,0 +1,36 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Uploaded and temporary files
+uploads/*
+!uploads/.gitkeep
+tmp/
+temp/
+*.tmp
+*.temp
+*.log
+
+# Build and distribution artifacts
+build/
+dist/
+
+# Test and coverage artifacts
+coverage/
+htmlcov/
+.coverage
